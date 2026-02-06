@@ -25,6 +25,6 @@ A real-time computer vision system that detects **eye blinks** and **smiles** fr
 
 ```bash
 git clone https://github.com/ayush-m1911/Face-Behavior-Detection.git
-cd Face-Behavior-Detection
+cd Eye-Blink-and-Smile-Detection
 pip install -r requirements.txt
 python main.py
